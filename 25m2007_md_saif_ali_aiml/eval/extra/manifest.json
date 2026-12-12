@@ -1,0 +1,49 @@
+{
+  "_comment": "Extra eval cases: UNSEEN field lists (no curated hints apply) run on the sample documents. Expected answers are not stored here: scripts/eval.py derives them at runtime from the sample answer files through `truth_map` (target key -> source key, {'first_of': key}, or null for 'not in the document').",
+  "cases": [
+    {"id": "x_lease_summary_001", "document": "lease_001.pdf", "schema": "lease_summary.json", "truth_from": "lease_001.json"},
+    {"id": "x_lease_summary_002", "document": "lease_002.docx", "schema": "lease_summary.json", "truth_from": "lease_002.json"},
+    {"id": "x_lease_summary_003", "document": "lease_003.pdf", "schema": "lease_summary.json", "truth_from": "lease_003.json"},
+    {"id": "x_property_snapshot", "document": "om_001.pdf", "schema": "property_snapshot.json", "truth_from": "om_001.json"},
+    {"id": "x_loan_terms_absent", "document": "om_001.pdf", "schema": "loan_terms.json", "truth_from": "om_001.json"}
+  ],
+  "truth_maps": {
+    "lease_summary.json": {
+      "tenant": "tenant_name",
+      "landlord": "landlord_legal_name",
+      "suite": "premises",
+      "rsf": "rentable_square_footage",
+      "term_start": "lease_commencement_date",
+      "term_end": "lease_expiration_date",
+      "term_length_months": "lease_term_months",
+      "starting_monthly_rent": {"first_of": "rent_schedule_monthly_rent"},
+      "deposit": "security_deposit_amount",
+      "can_renew": "renewal_option_exists",
+      "can_terminate_early": "early_termination_right",
+      "expense_base_year": "base_year_expenses",
+      "abatement_months": "free_rent_months",
+      "brokers": "broker_names"
+    },
+    "property_snapshot.json": {
+      "asset_name": "property_name",
+      "city": "city",
+      "state_code": "state",
+      "postal_code": "zip_code",
+      "total_units": "units",
+      "completion_year": "year_built",
+      "avg_unit_size": "average_unit_sf",
+      "pct_leased": "occupancy_pct",
+      "presenting_firm": "broker_name",
+      "list_price": "asking_price",
+      "cap_rate": "asking_cap_rate",
+      "acreage": "site_acres"
+    },
+    "loan_terms.json": {
+      "lender_name": null,
+      "loan_amount": null,
+      "interest_rate": null,
+      "maturity_date": null,
+      "secured_property": "property_name"
+    }
+  }
+}

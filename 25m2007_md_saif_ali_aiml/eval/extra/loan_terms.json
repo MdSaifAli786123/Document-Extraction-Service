@@ -1,0 +1,26 @@
+{
+  "name": "loan_terms",
+  "description": "Financing terms of an existing loan on the property.",
+  "fields": {
+    "lender_name": {
+      "name": "Lender",
+      "description": "Name of the lender of the existing mortgage loan."
+    },
+    "loan_amount": {
+      "name": "Loan Amount",
+      "description": "Original principal amount of the existing loan, as a number."
+    },
+    "interest_rate": {
+      "name": "Interest Rate",
+      "description": "Note rate of the existing loan, as a percentage number."
+    },
+    "maturity_date": {
+      "name": "Maturity Date",
+      "description": "Loan maturity date, YYYY-MM-DD."
+    },
+    "secured_property": {
+      "name": "Property",
+      "description": "Name of the property this document is about."
+    }
+  }
+}

@@ -1,0 +1,216 @@
+timestamp,git_sha,label,mode,document,status,score,cost_usd,latency_s,model_calls,cache_hits
+2026-11-26T02:26:14,ab23819,v1 baseline,direct,boxscore_001,SUCCESS,1.0,0.014888,5.5,1,0
+2026-11-26T02:26:14,ab23819,v1 baseline,direct,budget_001,SUCCESS,0.999,0.014147,46.1,16,0
+2026-11-26T02:26:14,ab23819,v1 baseline,direct,lease_001,SUCCESS,0.875,0.127236,89.3,27,1
+2026-11-26T02:26:14,ab23819,v1 baseline,direct,lease_002,SUCCESS,0.875,0.07804,50.6,3,0
+2026-11-26T02:26:14,ab23819,v1 baseline,direct,lease_003,SUCCESS,0.85,0.146335,93.2,23,1
+2026-11-26T02:26:14,ab23819,v1 baseline,direct,om_001,SUCCESS,1.0,0.010963,52.3,9,0
+2026-11-26T02:26:14,ab23819,v1 baseline,direct,rentroll_001,SUCCESS,0.999,0.036476,28.0,1,0
+2026-11-26T02:26:14,ab23819,v1 baseline,direct,t12_001,SUCCESS,1.0,0.039368,44.7,2,0
+2026-11-26T02:28:26,ab23819,v2 hints+arbiter context+dedupe,direct,lease_001,SUCCESS,0.95,0.06794,39.9,3,25
+2026-11-26T02:28:26,ab23819,v2 hints+arbiter context+dedupe,direct,lease_002,SUCCESS,0.95,0.046926,32.1,3,0
+2026-11-26T02:28:26,ab23819,v2 hints+arbiter context+dedupe,direct,lease_003,SUCCESS,0.9,0.094411,53.3,3,21
+2026-11-26T02:28:26,ab23819,v2 hints+arbiter context+dedupe,direct,rentroll_001,SUCCESS,0.999,0.031906,11.5,1,1
+2026-11-26T02:29:37,ab23819,v3 zero-if-absent rule,direct,boxscore_001,SUCCESS,1.0,0,0.2,0,1
+2026-11-26T02:29:37,ab23819,v3 zero-if-absent rule,direct,budget_001,SUCCESS,0.999,0,0.5,0,16
+2026-11-26T02:29:37,ab23819,v3 zero-if-absent rule,direct,lease_001,SUCCESS,0.95,0,2.5,0,28
+2026-11-26T02:29:37,ab23819,v3 zero-if-absent rule,direct,lease_002,SUCCESS,0.95,0,0.5,0,3
+2026-11-26T02:29:37,ab23819,v3 zero-if-absent rule,direct,lease_003,SUCCESS,0.9,0,3.7,0,24
+2026-11-26T02:29:37,ab23819,v3 zero-if-absent rule,direct,om_001,SUCCESS,1.0,0,1.0,0,9
+2026-11-26T02:29:37,ab23819,v3 zero-if-absent rule,direct,rentroll_001,SUCCESS,1.0,0,1.3,0,2
+2026-11-26T02:29:37,ab23819,v3 zero-if-absent rule,direct,t12_001,SUCCESS,1.0,0,0.9,0,2
+2026-11-26T02:35:18,f26ee82,exp planner openai/gpt-6-luna,direct,boxscore_001,SUCCESS,1.0,0.000779,7.8,1,0
+2026-11-26T02:35:18,f26ee82,exp planner openai/gpt-6-luna,direct,rentroll_001,SUCCESS,1.0,0.003465,31.7,2,0
+2026-11-26T02:35:18,f26ee82,exp planner openai/gpt-6-luna,direct,t12_001,SUCCESS,1.0,0.002589,18.6,2,0
+2026-11-26T02:35:41,f26ee82,exp planner anthropic/claude-haiku-5.5,direct,boxscore_001,SUCCESS,1.0,0.001322,9.5,1,0
+2026-11-26T02:35:41,f26ee82,exp planner anthropic/claude-haiku-5.5,direct,rentroll_001,SUCCESS,1.0,0.002928,22.0,1,0
+2026-11-26T02:35:41,f26ee82,exp planner anthropic/claude-haiku-5.5,direct,t12_001,SUCCESS,1.0,0.003157,17.1,2,0
+2026-11-26T02:36:09,f26ee82,exp planner deepseek/deepseek-v3.2,direct,boxscore_001,SUCCESS,1.0,0.001097,10.5,1,0
+2026-11-26T02:36:09,f26ee82,exp planner deepseek/deepseek-v3.2,direct,rentroll_001,SUCCESS,0.941,0.001675,23.8,1,0
+2026-11-26T02:36:09,f26ee82,exp planner deepseek/deepseek-v3.2,direct,t12_001,SUCCESS,0.856,0.003653,27.1,2,0
+2026-11-26T02:37:52,f26ee82,v4 dual cheap planners (cache off),direct,boxscore_001,SUCCESS,1.0,0.001635,8.0,2,0
+2026-11-26T02:37:52,f26ee82,v4 dual cheap planners (cache off),direct,rentroll_001,SUCCESS,1.0,0.003223,16.4,2,0
+2026-11-26T02:37:52,f26ee82,v4 dual cheap planners (cache off),direct,t12_001,SUCCESS,1.0,0.0042,20.7,3,0
+2026-11-26T02:40:04,82ac55f,"v5 final run, cache off (true costs)",direct,boxscore_001,SUCCESS,1.0,0.001684,9.0,2,0
+2026-11-26T02:40:04,82ac55f,"v5 final run, cache off (true costs)",direct,budget_001,SUCCESS,0.999,0.011181,50.6,16,0
+2026-11-26T02:40:04,82ac55f,"v5 final run, cache off (true costs)",direct,lease_001,SUCCESS,0.95,0.088649,79.5,28,0
+2026-11-26T02:40:04,82ac55f,"v5 final run, cache off (true costs)",direct,lease_002,SUCCESS,0.975,0.045736,55.7,3,0
+2026-11-26T02:40:04,82ac55f,"v5 final run, cache off (true costs)",direct,lease_003,SUCCESS,0.9,0.122393,107.8,24,0
+2026-11-26T02:40:04,82ac55f,"v5 final run, cache off (true costs)",direct,om_001,SUCCESS,1.0,0.010073,56.1,9,0
+2026-11-26T02:40:04,82ac55f,"v5 final run, cache off (true costs)",direct,rentroll_001,SUCCESS,1.0,0.005192,37.5,2,0
+2026-11-26T02:40:04,82ac55f,"v5 final run, cache off (true costs)",direct,t12_001,SUCCESS,1.0,0.004023,49.9,3,0
+2026-11-26T03:04:24,b077c19,"docker compose (2 workers), http, cold cache",http,boxscore_001,SUCCESS,1.0,0.001567,8.6,2,0
+2026-11-26T03:04:24,b077c19,"docker compose (2 workers), http, cold cache",http,budget_001,SUCCESS,0.999,0.010916,47.2,16,0
+2026-11-26T03:04:24,b077c19,"docker compose (2 workers), http, cold cache",http,lease_001,SUCCESS,0.95,0.087731,73.4,28,0
+2026-11-26T03:04:24,b077c19,"docker compose (2 workers), http, cold cache",http,lease_002,SUCCESS,0.95,0.042832,49.1,3,0
+2026-11-26T03:04:24,b077c19,"docker compose (2 workers), http, cold cache",http,lease_003,SUCCESS,0.9,0.124049,95.3,24,0
+2026-11-26T03:04:24,b077c19,"docker compose (2 workers), http, cold cache",http,om_001,SUCCESS,1.0,0.010292,50.9,9,0
+2026-11-26T03:04:24,b077c19,"docker compose (2 workers), http, cold cache",http,rentroll_001,SUCCESS,1.0,0.006841,44.7,3,0
+2026-11-26T03:04:24,b077c19,"docker compose (2 workers), http, cold cache",http,t12_001,SUCCESS,1.0,0.004388,22.4,3,0
+2026-11-26T03:24:10,54857b0,[ensemble] strategy experiment: sample single-entry,direct,lease_001,SUCCESS,0.95,0.058277,54.9,28,0
+2026-11-26T03:24:10,54857b0,[ensemble] strategy experiment: sample single-entry,direct,lease_002,SUCCESS,0.975,0.007826,22.9,2,0
+2026-11-26T03:24:10,54857b0,[ensemble] strategy experiment: sample single-entry,direct,lease_003,SUCCESS,0.9,0.117807,91.8,24,0
+2026-11-26T03:24:10,54857b0,[ensemble] strategy experiment: sample single-entry,direct,om_001,SUCCESS,1.0,0.026157,35.1,10,0
+2026-11-26T03:24:39,54857b0,[ensemble] strategy experiment: unseen schemas,direct,x_lease_summary_001,SUCCESS,0.929,0.030552,27.3,4,25
+2026-11-26T03:24:39,54857b0,[ensemble] strategy experiment: unseen schemas,direct,x_lease_summary_002,SUCCESS,0.929,0.016788,22.3,4,0
+2026-11-26T03:24:39,54857b0,[ensemble] strategy experiment: unseen schemas,direct,x_lease_summary_003,SUCCESS,1.0,0.027906,28.2,4,21
+2026-11-26T03:24:39,54857b0,[ensemble] strategy experiment: unseen schemas,direct,x_loan_terms_absent,SUCCESS,0.8,0.003957,10.9,3,7
+2026-11-26T03:24:39,54857b0,[ensemble] strategy experiment: unseen schemas,direct,x_property_snapshot,SUCCESS,1.0,0.005114,16.5,3,7
+2026-11-26T03:24:57,54857b0,[gated] strategy experiment: sample single-entry,direct,lease_001,SUCCESS,0.95,0,3.5,0,27
+2026-11-26T03:24:57,54857b0,[gated] strategy experiment: sample single-entry,direct,lease_002,SUCCESS,0.975,0,0.6,0,2
+2026-11-26T03:24:57,54857b0,[gated] strategy experiment: sample single-entry,direct,lease_003,SUCCESS,0.875,0.060418,16.5,1,23
+2026-11-26T03:24:57,54857b0,[gated] strategy experiment: sample single-entry,direct,om_001,SUCCESS,1.0,0,1.0,0,10
+2026-11-26T03:25:12,54857b0,[gated] strategy experiment: unseen schemas,direct,x_lease_summary_001,SUCCESS,0.857,0.007879,14.3,2,26
+2026-11-26T03:25:12,54857b0,[gated] strategy experiment: unseen schemas,direct,x_lease_summary_002,SUCCESS,0.929,0.016183,11.8,3,1
+2026-11-26T03:25:12,54857b0,[gated] strategy experiment: unseen schemas,direct,x_lease_summary_003,SUCCESS,1.0,0,5.3,0,25
+2026-11-26T03:25:12,54857b0,[gated] strategy experiment: unseen schemas,direct,x_loan_terms_absent,SUCCESS,0.8,0,1.4,0,10
+2026-11-26T03:25:12,54857b0,[gated] strategy experiment: unseen schemas,direct,x_property_snapshot,SUCCESS,1.0,0,1.2,0,10
+2026-11-26T03:25:23,54857b0,[cascade] strategy experiment: sample single-entry,direct,lease_001,SUCCESS,0.95,0.001516,8.6,1,26
+2026-11-26T03:25:23,54857b0,[cascade] strategy experiment: sample single-entry,direct,lease_002,SUCCESS,0.975,0.001447,6.4,1,1
+2026-11-26T03:25:23,54857b0,[cascade] strategy experiment: sample single-entry,direct,lease_003,SUCCESS,0.875,0.001693,9.6,1,22
+2026-11-26T03:25:23,54857b0,[cascade] strategy experiment: sample single-entry,direct,om_001,SUCCESS,0.966,0,1.1,0,8
+2026-11-26T03:25:38,54857b0,[cascade] strategy experiment: unseen schemas,direct,x_lease_summary_001,SUCCESS,0.857,0.003542,14.1,1,27
+2026-11-26T03:25:38,54857b0,[cascade] strategy experiment: unseen schemas,direct,x_lease_summary_002,SUCCESS,0.929,0.00173,6.9,1,2
+2026-11-26T03:25:38,54857b0,[cascade] strategy experiment: unseen schemas,direct,x_lease_summary_003,SUCCESS,1.0,0.002788,12.8,1,23
+2026-11-26T03:25:38,54857b0,[cascade] strategy experiment: unseen schemas,direct,x_loan_terms_absent,SUCCESS,0.8,0,1.3,0,9
+2026-11-26T03:25:38,54857b0,[cascade] strategy experiment: unseen schemas,direct,x_property_snapshot,SUCCESS,1.0,0,1.1,0,9
+2026-11-26T03:27:39,54857b0,[ensemble] strategy experiment 2: sample single-entry,direct,lease_001,SUCCESS,0.95,0.01588,6.7,1,27
+2026-11-26T03:27:39,54857b0,[ensemble] strategy experiment 2: sample single-entry,direct,lease_002,SUCCESS,0.975,0,0.5,0,2
+2026-11-26T03:27:39,54857b0,[ensemble] strategy experiment 2: sample single-entry,direct,lease_003,SUCCESS,0.9,0.07785,19.5,1,23
+2026-11-26T03:27:39,54857b0,[ensemble] strategy experiment 2: sample single-entry,direct,om_001,SUCCESS,1.0,0.012452,3.9,1,9
+2026-11-26T03:27:51,54857b0,[ensemble] strategy experiment 2: unseen schemas,direct,x_lease_summary_001,SUCCESS,0.857,0,3.5,0,28
+2026-11-26T03:27:51,54857b0,[ensemble] strategy experiment 2: unseen schemas,direct,x_lease_summary_002,SUCCESS,0.929,0.00716,3.4,1,3
+2026-11-26T03:27:51,54857b0,[ensemble] strategy experiment 2: unseen schemas,direct,x_lease_summary_003,SUCCESS,1.0,0.01541,7.5,1,24
+2026-11-26T03:27:51,54857b0,[ensemble] strategy experiment 2: unseen schemas,direct,x_loan_terms_absent,SUCCESS,1.0,0.004162,10.3,3,7
+2026-11-26T03:27:51,54857b0,[ensemble] strategy experiment 2: unseen schemas,direct,x_property_snapshot,SUCCESS,1.0,0,1.1,0,10
+2026-11-26T03:28:08,54857b0,[gated] strategy experiment 2: sample single-entry,direct,lease_001,SUCCESS,0.95,0,3.4,0,27
+2026-11-26T03:28:08,54857b0,[gated] strategy experiment 2: sample single-entry,direct,lease_002,SUCCESS,0.975,0,0.5,0,2
+2026-11-26T03:28:08,54857b0,[gated] strategy experiment 2: sample single-entry,direct,lease_003,SUCCESS,0.875,0.04577,15.8,1,23
+2026-11-26T03:28:08,54857b0,[gated] strategy experiment 2: sample single-entry,direct,om_001,SUCCESS,1.0,0,1.1,0,10
+2026-11-26T03:28:24,54857b0,[gated] strategy experiment 2: unseen schemas,direct,x_lease_summary_001,SUCCESS,0.929,0.042134,15.9,1,28
+2026-11-26T03:28:24,54857b0,[gated] strategy experiment 2: unseen schemas,direct,x_lease_summary_002,SUCCESS,0.929,0,0.5,0,4
+2026-11-26T03:28:24,54857b0,[gated] strategy experiment 2: unseen schemas,direct,x_lease_summary_003,SUCCESS,1.0,0.028814,14.2,1,24
+2026-11-26T03:28:24,54857b0,[gated] strategy experiment 2: unseen schemas,direct,x_loan_terms_absent,SUCCESS,1.0,0,1.3,0,10
+2026-11-26T03:28:24,54857b0,[gated] strategy experiment 2: unseen schemas,direct,x_property_snapshot,SUCCESS,1.0,0,1.0,0,10
+2026-11-26T03:28:35,54857b0,[cascade] strategy experiment 2: sample single-entry,direct,lease_001,SUCCESS,0.95,0.001459,9.5,1,26
+2026-11-26T03:28:35,54857b0,[cascade] strategy experiment 2: sample single-entry,direct,lease_002,SUCCESS,0.975,0.001194,7.7,1,1
+2026-11-26T03:28:35,54857b0,[cascade] strategy experiment 2: sample single-entry,direct,lease_003,SUCCESS,0.875,0.001554,9.8,1,22
+2026-11-26T03:28:35,54857b0,[cascade] strategy experiment 2: sample single-entry,direct,om_001,SUCCESS,0.966,0,1.1,0,8
+2026-11-26T03:28:57,54857b0,[cascade] strategy experiment 2: unseen schemas,direct,x_lease_summary_001,SUCCESS,0.929,0.053471,21.2,2,27
+2026-11-26T03:28:57,54857b0,[cascade] strategy experiment 2: unseen schemas,direct,x_lease_summary_002,SUCCESS,0.929,0.00154,6.6,1,2
+2026-11-26T03:28:57,54857b0,[cascade] strategy experiment 2: unseen schemas,direct,x_lease_summary_003,SUCCESS,1.0,0.024178,18.7,2,23
+2026-11-26T03:28:57,54857b0,[cascade] strategy experiment 2: unseen schemas,direct,x_loan_terms_absent,SUCCESS,1.0,0,1.3,0,9
+2026-11-26T03:28:57,54857b0,[cascade] strategy experiment 2: unseen schemas,direct,x_property_snapshot,SUCCESS,1.0,0,1.1,0,9
+2026-11-26T03:29:37,54857b0,[gated] strategy experiment 3: sample single-entry,direct,lease_001,SUCCESS,0.95,0,3.3,0,27
+2026-11-26T03:29:37,54857b0,[gated] strategy experiment 3: sample single-entry,direct,lease_002,SUCCESS,0.975,0,0.5,0,2
+2026-11-26T03:29:37,54857b0,[gated] strategy experiment 3: sample single-entry,direct,lease_003,SUCCESS,0.9,0,5.1,0,24
+2026-11-26T03:29:37,54857b0,[gated] strategy experiment 3: sample single-entry,direct,om_001,SUCCESS,1.0,0,1.0,0,10
+2026-11-26T03:29:43,54857b0,[gated] strategy experiment 3: unseen schemas,direct,x_lease_summary_001,SUCCESS,0.929,0,3.4,0,29
+2026-11-26T03:29:43,54857b0,[gated] strategy experiment 3: unseen schemas,direct,x_lease_summary_002,SUCCESS,0.929,0,0.5,0,4
+2026-11-26T03:29:43,54857b0,[gated] strategy experiment 3: unseen schemas,direct,x_lease_summary_003,SUCCESS,1.0,0,5.1,0,25
+2026-11-26T03:29:43,54857b0,[gated] strategy experiment 3: unseen schemas,direct,x_loan_terms_absent,SUCCESS,1.0,0,1.3,0,10
+2026-11-26T03:29:43,54857b0,[gated] strategy experiment 3: unseen schemas,direct,x_property_snapshot,SUCCESS,1.0,0,1.1,0,10
+2026-11-26T03:30:31,54857b0,[cascade] strategy experiment 3: sample single-entry,direct,lease_001,SUCCESS,0.95,0.005772,23.7,1,26
+2026-11-26T03:30:31,54857b0,[cascade] strategy experiment 3: sample single-entry,direct,lease_002,SUCCESS,0.975,0.003687,15.1,1,1
+2026-11-26T03:30:31,54857b0,[cascade] strategy experiment 3: sample single-entry,direct,lease_003,SUCCESS,0.9,0.054332,46.6,2,22
+2026-11-26T03:30:31,54857b0,[cascade] strategy experiment 3: sample single-entry,direct,om_001,SUCCESS,1.0,0.002021,9.4,1,9
+2026-11-26T03:30:56,54857b0,[cascade] strategy experiment 3: unseen schemas,direct,x_lease_summary_001,SUCCESS,0.857,0.063788,23.6,2,27
+2026-11-26T03:30:56,54857b0,[cascade] strategy experiment 3: unseen schemas,direct,x_lease_summary_002,SUCCESS,0.929,0.001919,7.3,1,2
+2026-11-26T03:30:56,54857b0,[cascade] strategy experiment 3: unseen schemas,direct,x_lease_summary_003,SUCCESS,0.929,0.036935,24.7,2,23
+2026-11-26T03:30:56,54857b0,[cascade] strategy experiment 3: unseen schemas,direct,x_loan_terms_absent,SUCCESS,1.0,0.00047,4.2,1,9
+2026-11-26T03:30:56,54857b0,[cascade] strategy experiment 3: unseen schemas,direct,x_property_snapshot,SUCCESS,1.0,0.001125,6.2,1,9
+2026-11-26T03:35:48,4b5a611,regression after edge-case fixes (gated default),direct,boxscore_001,SUCCESS,1.0,0.002067,11.5,2,0
+2026-11-26T03:35:48,4b5a611,regression after edge-case fixes (gated default),direct,budget_001,SUCCESS,0.999,0.014127,29.6,16,0
+2026-11-26T03:35:48,4b5a611,regression after edge-case fixes (gated default),direct,lease_001,SUCCESS,0.95,0.018217,25.0,4,25
+2026-11-26T03:35:48,4b5a611,regression after edge-case fixes (gated default),direct,lease_002,SUCCESS,0.95,0.030513,43.1,7,0
+2026-11-26T03:35:48,4b5a611,regression after edge-case fixes (gated default),direct,lease_003,SUCCESS,0.9,0.057351,50.2,5,21
+2026-11-26T03:35:48,4b5a611,regression after edge-case fixes (gated default),direct,om_001,SUCCESS,1.0,0,1.0,0,10
+2026-11-26T03:35:48,4b5a611,regression after edge-case fixes (gated default),direct,rentroll_001,SUCCESS,1.0,0.00622,34.4,3,0
+2026-11-26T03:35:48,4b5a611,regression after edge-case fixes (gated default),direct,t12_001,SUCCESS,1.0,0.005666,29.6,3,0
+2026-11-26T03:41:47,a8df00d,"final v2: evidence-gated doubt, cache off (true costs)",direct,boxscore_001,SUCCESS,1.0,0.001804,9.4,2,0
+2026-11-26T03:41:47,a8df00d,"final v2: evidence-gated doubt, cache off (true costs)",direct,budget_001,SUCCESS,0.997,0.011357,50.7,16,0
+2026-11-26T03:41:47,a8df00d,"final v2: evidence-gated doubt, cache off (true costs)",direct,lease_001,SUCCESS,0.95,0.062288,63.9,30,0
+2026-11-26T03:41:47,a8df00d,"final v2: evidence-gated doubt, cache off (true costs)",direct,lease_002,SUCCESS,0.95,0.037855,67.0,7,0
+2026-11-26T03:41:47,a8df00d,"final v2: evidence-gated doubt, cache off (true costs)",direct,lease_003,SUCCESS,0.9,0.085878,81.1,26,0
+2026-11-26T03:41:47,a8df00d,"final v2: evidence-gated doubt, cache off (true costs)",direct,om_001,SUCCESS,1.0,0.010467,57.9,9,0
+2026-11-26T03:41:47,a8df00d,"final v2: evidence-gated doubt, cache off (true costs)",direct,rentroll_001,SUCCESS,1.0,0.0036,27.9,2,0
+2026-11-26T03:41:47,a8df00d,"final v2: evidence-gated doubt, cache off (true costs)",direct,t12_001,SUCCESS,0.999,0.004739,50.3,3,0
+2026-11-26T03:45:07,af6c677,"final docker (fresh clone), http, cold cache",http,boxscore_001,SUCCESS,1.0,0.001648,10.7,2,0
+2026-11-26T03:45:07,af6c677,"final docker (fresh clone), http, cold cache",http,budget_001,SUCCESS,0.999,0.011662,47.7,16,0
+2026-11-26T03:45:07,af6c677,"final docker (fresh clone), http, cold cache",http,lease_001,SUCCESS,0.975,0.042418,57.8,29,0
+2026-11-26T03:45:07,af6c677,"final docker (fresh clone), http, cold cache",http,lease_002,SUCCESS,0.975,0.015737,51.6,6,0
+2026-11-26T03:45:07,af6c677,"final docker (fresh clone), http, cold cache",http,lease_003,SUCCESS,0.9,0.091884,81.8,26,0
+2026-11-26T03:45:07,af6c677,"final docker (fresh clone), http, cold cache",http,om_001,SUCCESS,1.0,0.010728,53.5,9,0
+2026-11-26T03:45:07,af6c677,"final docker (fresh clone), http, cold cache",http,rentroll_001,SUCCESS,1.0,0.003845,20.6,2,0
+2026-11-26T03:45:07,af6c677,"final docker (fresh clone), http, cold cache",http,t12_001,SUCCESS,0.999,0.004096,22.7,3,0
+2026-11-26T06:13:18,bd09b75,"after review fixes: invented hint examples, per-key hints, calibrated confidence (uncached)",direct,boxscore_001,SUCCESS,1.0,0.002007,8.6,2,0
+2026-11-26T06:13:18,bd09b75,"after review fixes: invented hint examples, per-key hints, calibrated confidence (uncached)",direct,budget_001,SUCCESS,0.999,0.01422,51.3,16,0
+2026-11-26T06:13:18,bd09b75,"after review fixes: invented hint examples, per-key hints, calibrated confidence (uncached)",direct,lease_001,SUCCESS,0.9,0.04241,65.2,29,0
+2026-11-26T06:13:18,bd09b75,"after review fixes: invented hint examples, per-key hints, calibrated confidence (uncached)",direct,lease_002,SUCCESS,0.95,0.028054,60.0,7,0
+2026-11-26T06:13:18,bd09b75,"after review fixes: invented hint examples, per-key hints, calibrated confidence (uncached)",direct,lease_003,SUCCESS,0.875,0.073141,83.6,26,0
+2026-11-26T06:13:18,bd09b75,"after review fixes: invented hint examples, per-key hints, calibrated confidence (uncached)",direct,om_001,SUCCESS,1.0,0.010558,56.9,9,0
+2026-11-26T06:13:18,bd09b75,"after review fixes: invented hint examples, per-key hints, calibrated confidence (uncached)",direct,rentroll_001,SUCCESS,1.0,0.038617,62.5,3,0
+2026-11-26T06:13:18,bd09b75,"after review fixes: invented hint examples, per-key hints, calibrated confidence (uncached)",direct,t12_001,SUCCESS,1.0,0.005793,50.4,3,0
+2026-11-26T06:14:01,bd09b75,after review fixes: unseen field lists,direct,x_lease_summary_001,SUCCESS,0.929,0,3.5,0,29
+2026-11-26T06:14:01,bd09b75,after review fixes: unseen field lists,direct,x_lease_summary_002,SUCCESS,1.0,0.013448,13.0,3,3
+2026-11-26T06:14:01,bd09b75,after review fixes: unseen field lists,direct,x_lease_summary_003,SUCCESS,1.0,0,5.4,0,25
+2026-11-26T06:14:01,bd09b75,after review fixes: unseen field lists,direct,x_loan_terms_absent,SUCCESS,1.0,0,1.5,0,10
+2026-11-26T06:14:01,bd09b75,after review fixes: unseen field lists,direct,x_property_snapshot,SUCCESS,1.0,0,1.3,0,10
+2026-11-26T06:29:35,1725a55,"final: Docker fresh clone over HTTP, cold cache, after review fixes",http,boxscore_001,SUCCESS,1.0,0.001607,10.7,2,0
+2026-11-26T06:29:35,1725a55,"final: Docker fresh clone over HTTP, cold cache, after review fixes",http,budget_001,SUCCESS,0.999,0.015158,22.9,16,0
+2026-11-26T06:29:35,1725a55,"final: Docker fresh clone over HTTP, cold cache, after review fixes",http,lease_001,SUCCESS,0.925,0.062873,57.4,30,0
+2026-11-26T06:29:35,1725a55,"final: Docker fresh clone over HTTP, cold cache, after review fixes",http,lease_002,SUCCESS,0.925,0.037074,31.0,7,0
+2026-11-26T06:29:35,1725a55,"final: Docker fresh clone over HTTP, cold cache, after review fixes",http,lease_003,SUCCESS,0.825,0.111684,71.3,26,0
+2026-11-26T06:29:35,1725a55,"final: Docker fresh clone over HTTP, cold cache, after review fixes",http,om_001,SUCCESS,1.0,0.01063,30.8,9,0
+2026-11-26T06:29:35,1725a55,"final: Docker fresh clone over HTTP, cold cache, after review fixes",http,rentroll_001,SUCCESS,1.0,0.003187,22.6,2,0
+2026-11-26T06:29:35,1725a55,"final: Docker fresh clone over HTTP, cold cache, after review fixes",http,t12_001,SUCCESS,1.0,0.005713,34.9,3,0
+2026-11-26T08:37:48,150f3a2,A/B verbatim snap ON (cache populate),direct,lease_001,SUCCESS,0.925,0.042198,27.1,5,25
+2026-11-26T08:37:48,150f3a2,A/B verbatim snap ON (cache populate),direct,lease_002,SUCCESS,0.9,0.021656,17.7,5,2
+2026-11-26T08:37:48,150f3a2,A/B verbatim snap ON (cache populate),direct,lease_003,SUCCESS,0.85,0.067028,43.9,5,21
+2026-11-26T08:37:48,150f3a2,A/B verbatim snap ON (cache populate),direct,om_001,SUCCESS,1.0,0.006747,17.7,2,7
+2026-11-26T08:37:57,150f3a2,"A/B verbatim snap ON, unseen lists",direct,x_lease_summary_001,SUCCESS,0.929,0,3.5,0,29
+2026-11-26T08:37:57,150f3a2,"A/B verbatim snap ON, unseen lists",direct,x_lease_summary_002,SUCCESS,1.0,0,0.9,0,6
+2026-11-26T08:37:57,150f3a2,"A/B verbatim snap ON, unseen lists",direct,x_lease_summary_003,SUCCESS,1.0,0,8.3,0,25
+2026-11-26T08:37:57,150f3a2,"A/B verbatim snap ON, unseen lists",direct,x_loan_terms_absent,SUCCESS,1.0,0,1.4,0,10
+2026-11-26T08:37:57,150f3a2,"A/B verbatim snap ON, unseen lists",direct,x_property_snapshot,SUCCESS,1.0,0,1.0,0,10
+2026-11-26T08:38:14,150f3a2,A/B verbatim snap OFF (same cached answers),direct,lease_001,SUCCESS,0.925,0,4.0,0,30
+2026-11-26T08:38:14,150f3a2,A/B verbatim snap OFF (same cached answers),direct,lease_002,SUCCESS,0.9,0,0.9,0,7
+2026-11-26T08:38:14,150f3a2,A/B verbatim snap OFF (same cached answers),direct,lease_003,SUCCESS,0.85,0,8.8,0,26
+2026-11-26T08:38:14,150f3a2,A/B verbatim snap OFF (same cached answers),direct,om_001,SUCCESS,1.0,0,1.1,0,9
+2026-11-26T08:38:25,150f3a2,"A/B verbatim snap OFF, unseen lists",direct,x_lease_summary_001,SUCCESS,0.929,0,4.4,0,29
+2026-11-26T08:38:25,150f3a2,"A/B verbatim snap OFF, unseen lists",direct,x_lease_summary_002,SUCCESS,1.0,0,1.0,0,6
+2026-11-26T08:38:25,150f3a2,"A/B verbatim snap OFF, unseen lists",direct,x_lease_summary_003,SUCCESS,1.0,0,9.4,0,25
+2026-11-26T08:38:25,150f3a2,"A/B verbatim snap OFF, unseen lists",direct,x_loan_terms_absent,SUCCESS,1.0,0,1.5,0,10
+2026-11-26T08:38:25,150f3a2,"A/B verbatim snap OFF, unseen lists",direct,x_property_snapshot,SUCCESS,1.0,0,1.2,0,10
+2026-11-26T08:39:49,150f3a2,,direct,lease_003,SUCCESS,0.85,0,8.9,0,26
+2026-11-26T08:43:57,150f3a2,address-style property names rule (uncached),direct,lease_001,SUCCESS,0.925,0.059396,54.4,30,0
+2026-11-26T08:43:57,150f3a2,address-style property names rule (uncached),direct,lease_002,SUCCESS,0.95,0.029063,42.9,7,0
+2026-11-26T08:43:57,150f3a2,address-style property names rule (uncached),direct,lease_003,SUCCESS,0.85,0.114003,71.6,26,0
+2026-11-26T08:43:57,150f3a2,address-style property names rule (uncached),direct,om_001,SUCCESS,1.0,0.010771,30.7,9,0
+2026-11-26T08:44:55,150f3a2,"address-style rule, unseen lists (uncached)",direct,x_lease_summary_001,SUCCESS,0.857,0.073807,57.0,29,0
+2026-11-26T08:44:55,150f3a2,"address-style rule, unseen lists (uncached)",direct,x_lease_summary_002,SUCCESS,0.929,0.00796,43.3,5,0
+2026-11-26T08:44:55,150f3a2,"address-style rule, unseen lists (uncached)",direct,x_lease_summary_003,SUCCESS,1.0,0.04286,54.6,25,0
+2026-11-26T08:44:55,150f3a2,"address-style rule, unseen lists (uncached)",direct,x_loan_terms_absent,SUCCESS,1.0,0.008525,39.3,10,0
+2026-11-26T08:44:55,150f3a2,"address-style rule, unseen lists (uncached)",direct,x_property_snapshot,SUCCESS,1.0,0.009284,39.3,10,0
+2026-11-26T08:48:31,daed5cd,"final: generic address-name rule, all samples (uncached)",direct,boxscore_001,SUCCESS,1.0,0.001661,8.8,2,0
+2026-11-26T08:48:31,daed5cd,"final: generic address-name rule, all samples (uncached)",direct,budget_001,SUCCESS,0.999,0.012549,49.9,16,0
+2026-11-26T08:48:31,daed5cd,"final: generic address-name rule, all samples (uncached)",direct,lease_001,SUCCESS,0.925,0.058642,65.1,30,0
+2026-11-26T08:48:31,daed5cd,"final: generic address-name rule, all samples (uncached)",direct,lease_002,SUCCESS,0.975,0.028182,63.3,7,0
+2026-11-26T08:48:31,daed5cd,"final: generic address-name rule, all samples (uncached)",direct,lease_003,SUCCESS,0.85,0.078022,78.1,26,0
+2026-11-26T08:48:31,daed5cd,"final: generic address-name rule, all samples (uncached)",direct,om_001,SUCCESS,1.0,0.010577,56.7,9,0
+2026-11-26T08:48:31,daed5cd,"final: generic address-name rule, all samples (uncached)",direct,rentroll_001,SUCCESS,1.0,0.003632,26.3,2,0
+2026-11-26T08:48:31,daed5cd,"final: generic address-name rule, all samples (uncached)",direct,t12_001,SUCCESS,0.999,0.003995,50.8,3,0
+2026-11-26T08:49:30,daed5cd,final: unseen lists (uncached),direct,x_lease_summary_001,SUCCESS,0.929,0.067137,54.5,29,0
+2026-11-26T08:49:30,daed5cd,final: unseen lists (uncached),direct,x_lease_summary_002,SUCCESS,1.0,0.008125,43.3,5,0
+2026-11-26T08:49:30,daed5cd,final: unseen lists (uncached),direct,x_lease_summary_003,SUCCESS,0.929,0.062998,57.7,25,0
+2026-11-26T08:49:30,daed5cd,final: unseen lists (uncached),direct,x_loan_terms_absent,SUCCESS,1.0,0.008305,39.2,10,0
+2026-11-26T08:49:30,daed5cd,final: unseen lists (uncached),direct,x_property_snapshot,SUCCESS,1.0,0.009362,37.6,10,0
+2026-11-26T09:44:33,36a95bf,generic option rule: unseen lists (uncached),direct,x_lease_summary_001,SUCCESS,0.929,0.032717,66.4,28,0
+2026-11-26T09:44:33,36a95bf,generic option rule: unseen lists (uncached),direct,x_lease_summary_002,SUCCESS,0.929,0.015639,65.6,6,0
+2026-11-26T09:44:33,36a95bf,generic option rule: unseen lists (uncached),direct,x_lease_summary_003,SUCCESS,0.929,0.062611,72.1,25,0
+2026-11-26T09:44:33,36a95bf,generic option rule: unseen lists (uncached),direct,x_loan_terms_absent,SUCCESS,1.0,0.00837,59.3,10,0
+2026-11-26T09:44:33,36a95bf,generic option rule: unseen lists (uncached),direct,x_property_snapshot,SUCCESS,1.0,0.009535,60.9,10,0
+2026-11-26T09:45:34,36a95bf,generic option rule: leases (uncached),direct,lease_001,SUCCESS,0.9,0.062821,52.3,30,0
+2026-11-26T09:45:34,36a95bf,generic option rule: leases (uncached),direct,lease_002,SUCCESS,0.95,0.034422,44.7,7,0
+2026-11-26T09:45:34,36a95bf,generic option rule: leases (uncached),direct,lease_003,SUCCESS,0.85,0.082729,60.4,26,0
+2026-11-26T09:46:19,9059f8e,final code: om_001 (uncached),direct,om_001,SUCCESS,1.0,0.023215,20.3,10,0

@@ -1,0 +1,378 @@
+{
+ "schema": "lease_abstraction",
+ "entries": [
+  {
+   "tenant_name": {
+    "value": "M.J. Delacroix & Associates, P.C.",
+    "citation": "[Page 2] TENANT: M.J. Delacroix & Associates, P.C. an Illinois corporation",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "landlord_legal_name": {
+    "value": "TRENT MA-II HOLLIS OFFICE PLAZA, INC.",
+    "citation": "[Page 2] LANDLORD: TRENT MA-II HOLLIS OFFICE PLAZA, INC. a Delaware corporation",
+    "confidence": 0.88,
+    "page_numbers": [
+     2
+    ]
+   },
+   "property_name": {
+    "value": "Hollis Office Plaza",
+    "citation": "[Page 2] BUILDING: Hollis Office Plaza",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "building_address": {
+    "value": "1850 Hollis Road, Fairmont Hills, Illinois 60517",
+    "citation": "[Page 2] 1850 Hollis Road Fairmont Hills, Illinois 60517",
+    "confidence": 0.88,
+    "page_numbers": [
+     2
+    ]
+   },
+   "premises": {
+    "value": "Suite 214W",
+    "citation": "[Page 2] PREMISES: Second Floor, West Section, Suite 214W",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "rentable_square_footage": {
+    "value": 1892,
+    "citation": "[Page 2] PREMISES RENTABLE AREA: approximately 1,892 square feet",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "pro_rata_share": {
+    "value": 0.91,
+    "citation": "[Page 2] TENANT'S PROPORTIONATE SHARE: 0.91 %",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "permitted_use": {
+    "value": "General Office: Architecture",
+    "citation": "[Page 2] USE: General Office: Architecture",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "lease_execution_date": {
+    "value": "1993-03-05",
+    "citation": "[Page 2] LEASE REFERENCE DATE: March 5, 19 93",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "lease_commencement_date": {
+    "value": "1993-05-01",
+    "citation": "[Page 2] COMMENCEMENT DATE: May 1, 19 93",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "rent_commencement_date": {
+    "value": "1993-05-01",
+    "citation": "[Page 18] 05/01/93 - 04/30/94 | $ 23,184 | $ 1,932 | 12 | $ 23,184",
+    "confidence": 0.97,
+    "page_numbers": [
+     18
+    ]
+   },
+   "lease_expiration_date": {
+    "value": "1998-04-30",
+    "citation": "[Page 2] TERMINATION DATE: April 30, 19 98",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "lease_term_months": {
+    "value": 60,
+    "citation": "[Page 2] TERM OF LEASE: Five years and no months",
+    "confidence": 0.85,
+    "page_numbers": [
+     2
+    ]
+   },
+   "rent_schedule_start_dates": {
+    "value": [
+     "1993-05-01",
+     "1994-05-01",
+     "1995-05-01",
+     "1996-05-01",
+     "1997-05-01"
+    ],
+    "citation": "[Page 18] 05/01/93 - 04/30/94 05/01/94 - 04/30/95 05/01/95 - 04/30/96 05/01/96 - 04/30/97 05/01/97 - 04/30/98",
+    "confidence": 0.97,
+    "page_numbers": [
+     18
+    ]
+   },
+   "rent_schedule_end_dates": {
+    "value": [
+     "1994-04-30",
+     "1995-04-30",
+     "1996-04-30",
+     "1997-04-30",
+     "1998-04-30"
+    ],
+    "citation": "[Page 18] 05/01/93 - 04/30/94 05/01/94 - 04/30/95 05/01/95 - 04/30/96 05/01/96 - 04/30/97 05/01/97 - 04/30/98",
+    "confidence": 0.97,
+    "page_numbers": [
+     18
+    ]
+   },
+   "rent_schedule_monthly_rent": {
+    "value": [
+     1932,
+     1990,
+     2050,
+     2111,
+     2174
+    ],
+    "citation": "[Page 18] | 05/01/93 - 04/30/94 | $ 23,184 | $ 1,932 | 12 | $ 23,184 |",
+    "confidence": 0.97,
+    "page_numbers": [
+     18
+    ]
+   },
+   "rent_schedule_annual_rent_per_rsf": {
+    "value": [
+     12.25,
+     12.62,
+     13,
+     13.39,
+     13.79
+    ],
+    "citation": "[Page 18] | 05/01/93 - 04/30/94 | $ 23,184 | $ 1,932 | 12 | $ 23,184 |",
+    "confidence": 0.97,
+    "page_numbers": [
+     18
+    ]
+   },
+   "total_base_rent": {
+    "value": 123084,
+    "citation": "[Page 18] 60 | $ 123,084",
+    "confidence": 0.97,
+    "page_numbers": [
+     18
+    ]
+   },
+   "base_rent_escalation": {
+    "value": "fixed steps per schedule",
+    "citation": "[Page 18] ANNUAL BASE RENT $ 23,184 $ 23,880 $ 24,600 $ 25,332 $ 26,088",
+    "confidence": 0.97,
+    "page_numbers": [
+     18
+    ]
+   },
+   "free_rent_months": {
+    "value": 0,
+    "citation": "[Page 18] 05/01/93 - 04/30/94 | $ 23,184 | $ 1,932 | 12 | $ 23,184",
+    "confidence": 0.97,
+    "page_numbers": [
+     18
+    ]
+   },
+   "security_deposit_amount": {
+    "value": 2150,
+    "citation": "[Page 2] SECURITY DEPOSIT: $ [struck: 2,400] [handwritten: 2150] [signature: Delacroix]",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "letter_of_credit_required": {
+    "value": false,
+    "citation": "[Page 4] Tenant has deposited with Landlord the Security Deposit.",
+    "confidence": 0.97,
+    "page_numbers": [
+     4
+    ]
+   },
+   "expense_structure": {
+    "value": "base year 1993",
+    "citation": "[Page 2] BASE YEAR (DIRECT EXPENSES): 19 93",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "base_year_expenses": {
+    "value": 1993,
+    "citation": "[Page 2] BASE YEAR (DIRECT EXPENSES): 19 93",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "base_year_taxes": {
+    "value": 1993,
+    "citation": "[Page 2] BASE YEAR (TAXES): 19 93",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "electricity_provision": {
+    "value": "Landlord furnishes electricity for standard office use; excess use metered or estimated and billed to Tenant",
+    "citation": "[Page 7] (f) electricity for lighting, convenience outlets and other direct uses.",
+    "confidence": 0.85,
+    "page_numbers": [
+     7
+    ]
+   },
+   "parking_spaces": {
+    "value": null,
+    "citation": "",
+    "confidence": 0.9
+   },
+   "parking_monthly_charge": {
+    "value": null,
+    "citation": "",
+    "confidence": 0.9
+   },
+   "ti_allowance_total": {
+    "value": null,
+    "citation": "",
+    "confidence": 0.9
+   },
+   "renewal_option_exists": {
+    "value": false,
+    "citation": "[Page 2] TERM OF LEASE: Five years and no months beginning on the Commencement Date and ending on the Termination Date",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "renewal_options_count": {
+    "value": 0,
+    "citation": "[Page 2] TERM OF LEASE: Five years and no months beginning on the Commencement Date and ending on the Termination Date",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "renewal_term_months": {
+    "value": [],
+    "citation": "",
+    "confidence": 0.9
+   },
+   "renewal_notice_months": {
+    "value": [],
+    "citation": "",
+    "confidence": 0.9
+   },
+   "early_termination_right": {
+    "value": false,
+    "citation": "[Page 3] Tenant shall have the option to terminate this Lease unless said delay is as a result of: (a) Tenant's failure to agree to plans and specifications",
+    "confidence": 0.97,
+    "page_numbers": [
+     3
+    ]
+   },
+   "termination_fee_description": {
+    "value": null,
+    "citation": "",
+    "confidence": 0.9
+   },
+   "right_to_sublet": {
+    "value": "With prior written consent of Landlord",
+    "citation": "[Page 6] without the prior written consent of Landlord",
+    "confidence": 0.97,
+    "page_numbers": [
+     6
+    ]
+   },
+   "guarantor_name": {
+    "value": "MARTIN J. DELACROIX",
+    "citation": "[Page 25] Guarantor: [handwritten: MARTIN J. DELACROIX]",
+    "confidence": 0.97,
+    "page_numbers": [
+     25
+    ]
+   },
+   "broker_names": {
+    "value": [
+     "Meridian Commercial Realty Group, Inc."
+    ],
+    "citation": "[Page 2] REAL ESTATE BROKER DUE COMMISSION: Meridian Commercial Realty Group, Inc.",
+    "confidence": 0.97,
+    "page_numbers": [
+     2
+    ]
+   },
+   "late_fee": {
+    "value": "a late charge in an amount equal to the greater of: (a) $75.00, or (b) a sum equal to 6% of the unpaid rent or other payment",
+    "citation": "[Page 3] a late charge in an amount equal to the greater of: (a) $75.00, or (b) a sum equal to 6% of the unpaid rent or other payment.",
+    "confidence": 0.88,
+    "page_numbers": [
+     3
+    ]
+   },
+   "holdover_rent": {
+    "value": "150% of the Annual Rent for the last period prior to the date of such termination plus all Rent Adjustments as provided for in Article 41 prorated on a daily basis",
+    "citation": "[Page 8] Tenant shall pay Landlord for each day Tenant retains possession of the Premises or part thereof after termination hereof by lapse of time or otherwise 150% of the amount of the Annual Rent for the last period prior to the date of such termination plus all Rent Adjustments as provided for in Arti...",
+    "confidence": 0.8,
+    "page_numbers": [
+     8
+    ]
+   }
+  }
+ ],
+ "metadata": {
+  "model_calls": 30,
+  "tokens_in": 208082,
+  "tokens_out": 44544,
+  "cost_usd": 0.062821,
+  "models": {
+   "anthropic/claude-haiku-5.5": {
+    "calls": 27,
+    "tokens_in": 157178,
+    "tokens_out": 39536,
+    "cost_usd": 0.034864
+   },
+   "anthropic/claude-sonnet-5.5": {
+    "calls": 1,
+    "tokens_in": 7111,
+    "tokens_out": 606,
+    "cost_usd": 0.020282
+   },
+   "openai/gpt-6-luna": {
+    "calls": 2,
+    "tokens_in": 43793,
+    "tokens_out": 4402,
+    "cost_usd": 0.007675
+   }
+  },
+  "latency_ms": 52271,
+  "pipeline": {
+   "route": "single",
+   "document_kind": "pdf",
+   "pages": 25,
+   "ocr_pages": 25,
+   "llm_cache_hits": 0,
+   "llm_failures": 0,
+   "cost_usd_if_uncached": 0.062821,
+   "field_tiers": {
+    "strategy": "gated",
+    "fields": 40,
+    "cheap_agree": 39,
+    "strong": 1
+   },
+   "warnings": []
+  }
+ }
+}

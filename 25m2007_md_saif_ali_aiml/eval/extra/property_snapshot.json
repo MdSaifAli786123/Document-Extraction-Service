@@ -1,0 +1,18 @@
+{
+  "name": "property_snapshot",
+  "description": "High-level facts about the property being marketed.",
+  "fields": {
+    "asset_name": {"name": "Asset", "description": "Name of the apartment community."},
+    "city": {"name": "City", "description": "City where it is located."},
+    "state_code": {"name": "State", "description": "State abbreviation."},
+    "postal_code": {"name": "ZIP", "description": "Postal code."},
+    "total_units": {"name": "Unit Count", "description": "How many apartment units the property has."},
+    "completion_year": {"name": "Year Completed", "description": "Year construction was completed."},
+    "avg_unit_size": {"name": "Average Unit Size", "description": "Average unit size in square feet."},
+    "pct_leased": {"name": "Leased %", "description": "Percentage of units currently leased."},
+    "presenting_firm": {"name": "Listing Broker", "description": "Firm marketing the property."},
+    "list_price": {"name": "List Price", "description": "Asking price, if the offering is priced."},
+    "cap_rate": {"name": "Cap Rate", "description": "Quoted cap rate, if any."},
+    "acreage": {"name": "Land Area", "description": "Site size in acres."}
+  }
+}

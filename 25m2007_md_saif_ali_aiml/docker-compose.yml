@@ -1,0 +1,67 @@
+# docker compose up            -> redis + api (:8080) + 2 workers
+# docker compose up --scale worker=6   -> more throughput (each worker runs WORKER_CONCURRENCY jobs)
+x-app-env: &app-env
+  LLM_BASE_URL: ${LLM_BASE_URL:-}
+  LLM_API_KEY: ${LLM_API_KEY:-}
+  REDIS_URL: redis://redis:6379/0
+  DATA_DIR: /data
+  LOG_LEVEL: ${LOG_LEVEL:-INFO}
+  WORKER_CONCURRENCY: ${WORKER_CONCURRENCY:-6}
+  LLM_MAX_CONCURRENCY: ${LLM_MAX_CONCURRENCY:-12}
+  JOB_SOFT_DEADLINE_S: ${JOB_SOFT_DEADLINE_S:-1200}
+  JOB_HARD_DEADLINE_S: ${JOB_HARD_DEADLINE_S:-1620}
+  LLM_CACHE: ${LLM_CACHE:-1}
+  EXTRACT_STRATEGY: ${EXTRACT_STRATEGY:-gated}
+  WEBHOOK_ALLOW_PRIVATE: ${WEBHOOK_ALLOW_PRIVATE:-1}
+
+services:
+  redis:
+    image: redis:7.4-alpine
+    command: ["redis-server", "--appendonly", "yes", "--save", "60", "1"]
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 1s
+      timeout: 2s
+      retries: 60
+    restart: unless-stopped
+
+  api:
+    build: .
+    image: doc-extraction:latest
+    command: ["uvicorn", "app.api:app", "--host", "0.0.0.0", "--port", "8080", "--workers", "2", "--timeout-keep-alive", "30"]
+    ports:
+      - "8080:8080"
+    environment: *app-env
+    volumes:
+      - job-data:/data
+    depends_on:
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8080/health', timeout=3).status == 200 else 1)"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+    restart: unless-stopped
+
+  worker:
+    # Same image as api, built once (building it per service exported it twice on a clean machine).
+    image: doc-extraction:latest
+    pull_policy: never
+    command: ["python", "-m", "app.worker"]
+    environment: *app-env
+    volumes:
+      - job-data:/data
+    depends_on:
+      redis:
+        condition: service_healthy
+    deploy:
+      replicas: 2
+    stop_grace_period: 30s
+    restart: unless-stopped
+
+volumes:
+  redis-data:
+  job-data:

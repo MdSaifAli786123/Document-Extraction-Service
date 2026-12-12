@@ -1,0 +1,199 @@
+{
+  "description_hint": "Read the whole lease including the reference/summary page, riders, exhibits, work letters, guaranties and amendments. Later or handwritten provisions govern.",
+  "fields": {
+    "tenant_name": {
+      "type": "string",
+      "hint": "Legal entity name of the tenant as written in the parties clause or reference page, including suffix (LLC, Inc., P.C.). Do not include the state of formation or the role label."
+    },
+    "landlord_legal_name": {
+      "type": "string",
+      "hint": "Legal entity name of the landlord as written in the parties clause or reference page, including suffix. Not the managing agent."
+    },
+    "property_name": {
+      "type": "string",
+      "hint": "The building/property name as printed on the lease's title/cover page or reference page (e.g. 'Maple Ridge Center', '400 Commerce Point'). Prefer the title-page name over an address-style name from a 'commonly known as' clause. If the lease names the building only by its address, that address is the name: return it without city, state or ZIP."
+    },
+    "building_address": {
+      "type": "string",
+      "hint": "Building street address in one line as written: 'street, city, state ZIP'. If the lease says the building is 'commonly known as' a name plus address, copy that phrase (e.g. 'ONE X PLACE, 850 N. X AVENUE, City, State ZIP')."
+    },
+    "premises": {
+      "type": "string",
+      "hint": "Only the suite/unit/floor identifier, e.g. 'Suite 1150' or 'Suite 3B'. When both floor and suite are given, return the suite."
+    },
+    "rentable_square_footage": {
+      "type": "number",
+      "hint": "Rentable square feet of the premises (not the building)."
+    },
+    "pro_rata_share": {
+      "type": "percent",
+      "computed": true,
+      "hint": "Tenant's share in percent as stated (2.37 for '2.37 %'). If the lease defines it as premises RSF divided by building RSF and states both, compute premises/building*100 rounded to 3 decimals and give the calc. null if no share and no basis to compute."
+    },
+    "permitted_use": {
+      "type": "string",
+      "hint": "Copy the use clause's operative phrase verbatim, e.g. 'general office use and no other purpose' or 'Retail: Specialty Apparel'. Do not shorten or paraphrase."
+    },
+    "lease_execution_date": {
+      "type": "date",
+      "hint": "The date the lease is 'made as of' / dated / Lease Reference Date. Not the commencement date; use signature dates only if no such date exists."
+    },
+    "lease_commencement_date": {
+      "type": "date",
+      "hint": "Start date of the term."
+    },
+    "rent_commencement_date": {
+      "type": "date",
+      "hint": "Date base rent starts being payable. If base rent is abated for the first N months of the term, it is the day after the abatement ends (term starts Oct 1 with 3 months abated -> Jan 1). Otherwise equal to the commencement date."
+    },
+    "lease_expiration_date": {
+      "type": "date",
+      "hint": "Last day of the initial term (termination/expiration date)."
+    },
+    "lease_term_months": {
+      "type": "integer",
+      "computed": true,
+      "hint": "Length of the initial term in months, e.g. 'five years and no months' = 60."
+    },
+    "rent_schedule_start_dates": {
+      "type": "list[date]",
+      "hard": true,
+      "hint": "Start date of each base-rent period exactly as in the lease's base rent table/schedule, in order. If one flat rent applies to the whole term, one item: the first date of that period as printed (usually the commencement date)."
+    },
+    "rent_schedule_end_dates": {
+      "type": "list[date]",
+      "hard": true,
+      "hint": "End date of each base-rent period, aligned with the start dates. Two-digit years like 04/30/94 mean 1994."
+    },
+    "rent_schedule_monthly_rent": {
+      "type": "list[number]",
+      "hard": true,
+      "hint": "Monthly base rent of each period, aligned with the start dates. If only annual rent is given, monthly = annual/12."
+    },
+    "rent_schedule_annual_rent_per_rsf": {
+      "type": "list[number]",
+      "computed": true,
+      "hint": "Per period: monthly rent * 12 / rentable square footage, rounded to 2 decimals."
+    },
+    "total_base_rent": {
+      "type": "number",
+      "computed": true,
+      "hint": "Sum over the schedule of monthly rent times months in each period (ignore abatements)."
+    },
+    "base_rent_escalation": {
+      "type": "string",
+      "hint": "'fixed steps per schedule' when the schedule lists different fixed amounts per period; 'X% annually' when increases are stated as a percentage; 'none' when one flat rent applies for the whole term."
+    },
+    "free_rent_months": {
+      "type": "number",
+      "hint": "Total months of base rent abatement in the initial term (e.g. 'Base Rent shall abate for the first three months' -> 3). 0 if the lease grants none."
+    },
+    "security_deposit_amount": {
+      "type": "number",
+      "hint": "Cash security deposit. If a printed amount is struck through and replaced (handwritten or by amendment), use the replacement. Not letter-of-credit amounts."
+    },
+    "letter_of_credit_required": {
+      "type": "boolean",
+      "hint": "true only if the lease REQUIRES a letter of credit. An option for the tenant to provide one in lieu of cash is false."
+    },
+    "expense_structure": {
+      "type": "string",
+      "hint": "How operating expenses pass through, short: 'base year 2019', 'expense stop $x per RSF', 'net', 'gross'. Use the base year form when the lease uses a base year. null if the lease has no expense pass-through provision."
+    },
+    "base_year_expenses": {
+      "type": "year",
+      "hint": "Base year for operating expenses (four digits; '20 07' = 2007). null if no base year."
+    },
+    "base_year_taxes": {
+      "type": "year",
+      "hint": "Base year for real estate taxes. null if none."
+    },
+    "electricity_provision": {
+      "type": "string",
+      "hint": "Short summary phrase (max ~15 words) of who furnishes electricity and how it is billed, e.g. 'Tenant pays utility company directly via own meter' or 'Included in Base Rent up to standard usage; excess billed to Tenant'. No parentheticals."
+    },
+    "parking_spaces": {
+      "type": "integer",
+      "hint": "Only a stated count of spaces granted to the tenant; otherwise null."
+    },
+    "parking_monthly_charge": {
+      "type": "number",
+      "hint": "Only a stated monthly charge per space; otherwise null."
+    },
+    "ti_allowance_total": {
+      "type": "number",
+      "hint": "Total tenant improvement / build-out allowance or landlord work cost cap in dollars, from the lease or work letter. null if none."
+    },
+    "renewal_option_exists": {
+      "type": "boolean",
+      "hint": "true if the tenant has an option to renew/extend the term."
+    },
+    "renewal_options_count": {
+      "type": "integer",
+      "hint": "Number of renewal options; 0 if none."
+    },
+    "renewal_term_months": {
+      "type": "list[integer]",
+      "hint": "Length in months of each renewal option (five years = 60). Empty list if none."
+    },
+    "renewal_notice_months": {
+      "type": "list[number]",
+      "hint": "Months of advance notice required to exercise each option (e.g. 'at least nine months prior' = 9). Empty list if none."
+    },
+    "early_termination_right": {
+      "type": "boolean",
+      "hint": "true only if the tenant has a stand-alone contractual option to end the lease early (e.g. an 'Option to Terminate' clause, usually with a fee). A right that arises only in response to a landlord action or event (relocation, casualty, condemnation, landlord default) does NOT count -> false."
+    },
+    "termination_fee_description": {
+      "type": "string",
+      "hint": "Short description of how the termination fee is computed, close to the lease's wording; null if the tenant has no stand-alone termination option."
+    },
+    "right_to_sublet": {
+      "type": "string",
+      "hint": "Short standard phrase only: 'With prior written consent of Landlord' plus ', not unreasonably withheld' if the lease says consent shall not be unreasonably withheld. Do not add recapture or other conditions."
+    },
+    "guarantor_name": {
+      "type": "string",
+      "hint": "Name of the guarantor from a guaranty or rider (person or entity). null if there is no guaranty."
+    },
+    "broker_names": {
+      "type": "list[string]",
+      "hint": "Brokers/brokerage firms named in the brokers clause or reference page, as written. Empty list if none."
+    },
+    "late_fee": {
+      "type": "string",
+      "hint": "Copy the operative words of the late charge verbatim from the lease (amount/percentage and any interest), starting at the charge itself, e.g. 'five percent (5%) of the overdue amount plus interest at 10% per annum'. No paraphrase, no added trigger conditions."
+    },
+    "holdover_rent": {
+      "type": "string",
+      "hint": "Copy the operative words verbatim from the holdover clause, starting at the amount, e.g. '125% of the Monthly Base Rent in effect immediately before expiration ...'. No paraphrase."
+    }
+  },
+  "derive": {
+    "lease_term_months": {
+      "fn": "months_between",
+      "args": [
+        "lease_commencement_date",
+        "lease_expiration_date"
+      ],
+      "policy": "prefer"
+    },
+    "rent_schedule_annual_rent_per_rsf": {
+      "fn": "annual_psf_list",
+      "args": [
+        "rent_schedule_monthly_rent",
+        "rentable_square_footage"
+      ],
+      "policy": "prefer"
+    },
+    "total_base_rent": {
+      "fn": "schedule_total",
+      "args": [
+        "rent_schedule_start_dates",
+        "rent_schedule_end_dates",
+        "rent_schedule_monthly_rent"
+      ],
+      "policy": "check"
+    }
+  }
+}

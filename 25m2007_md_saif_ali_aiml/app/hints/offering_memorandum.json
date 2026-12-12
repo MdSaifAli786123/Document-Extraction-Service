@@ -1,0 +1,38 @@
+{
+  "description_hint": "Use the subject property's own figures (offering summary, property overview, unit mix, financials). Comparable properties are not the subject.",
+  "fields": {
+    "property_name": {"type": "string", "hint": "Property name as the OM presents it in its summary table (title case as written there)."},
+    "address": {"type": "string", "hint": "Street line only, e.g. '1825 W Orchard Blvd.'."},
+    "city": {"type": "string"},
+    "state": {"type": "string", "hint": "Two-letter code."},
+    "zip_code": {"type": "string", "hint": "Five-digit ZIP as a string."},
+    "county": {"type": "string", "hint": "County name without the word 'County'. null if not stated."},
+    "submarket": {"type": "string", "hint": "Submarket name as the OM states it (e.g. 'located in the X submarket' -> 'X'). null if not named."},
+    "broker_name": {"type": "string", "hint": "Brokerage firm presenting the offering (e.g. '<Firm> is pleased to present ...')."},
+    "units": {"type": "integer"},
+    "year_built": {"type": "year", "hint": "Year built / completed."},
+    "year_renovated": {"type": "year", "hint": "Only if a renovation year is stated; else null."},
+    "building_type": {"type": "string", "hint": "As named in the summary, e.g. 'Mid-Rise'."},
+    "number_of_buildings": {"type": "integer", "hint": "Residential buildings count from the summary."},
+    "stories": {"type": "string", "hint": "As written, e.g. '2 & 3' or '4'."},
+    "rentable_sf": {"type": "number"},
+    "average_unit_sf": {"type": "number", "computed": true, "hint": "OM's average unit size; otherwise rentable SF / units rounded."},
+    "site_acres": {"type": "number"},
+    "parking_spaces": {"type": "integer", "hint": "Total parking spaces."},
+    "parking_ratio": {"type": "number", "hint": "Spaces per unit as stated (e.g. 1.65)."},
+    "asking_price": {"type": "number", "hint": "Only a quoted asking/list price. Unpriced offerings ('call for offers', 'market bid') -> null."},
+    "price_per_unit": {"type": "number", "computed": true, "hint": "Asking price / units, rounded. null when there is no asking price."},
+    "asking_cap_rate": {"type": "percent", "hint": "Quoted asking cap rate; null if not quoted."},
+    "occupancy_pct": {"type": "percent", "hint": "Current leased/occupied % of the subject as of its rent roll (e.g. '71% leased as of the 9/13/2023 rent roll' -> 71). Not comps, not proforma."},
+    "average_in_place_rent": {"type": "number", "hint": "Subject property's average in-place (effective) rent per unit per month, e.g. the subject's row in the rent comparables table (marked S/Subject) when its rents are in-place. Not market rent, not comps."},
+    "market_rent": {"type": "number", "hint": "Subject's average market rent per unit per month (summary or unit mix totals)."},
+    "market_rent_psf": {"type": "number", "hint": "Subject's market rent per SF per month."},
+    "unit_types": {"type": "list[string]", "hint": "Floor plan names from the subject's unit mix table in order, exactly as written (e.g. 'Willow w/ Den'). No bed/bath descriptions, no totals."},
+    "noi_t12": {"type": "number", "hint": "Trailing-12 / T12 / actual historical NOI total; null if the OM gives none."},
+    "noi_proforma": {"type": "number", "hint": "Pro forma / Year 1 total NOI (not per unit) from the financial analysis."}
+  },
+  "derive": {
+    "price_per_unit": {"fn": "ratio_round", "args": ["asking_price", "units"], "policy": "prefer"},
+    "average_unit_sf": {"fn": "ratio_round", "args": ["rentable_sf", "units"], "policy": "fill"}
+  }
+}

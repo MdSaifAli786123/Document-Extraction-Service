@@ -1,0 +1,23 @@
+{
+  "description_hint": "Rows are detail lines that have a GL code. Total rows and section headers are not rows.",
+  "fields": {
+    "property_name": {"type": "string", "scope": "document", "hint": "Property name from the report header (e.g. the building name printed under the title), not the software, company or cost-center text."},
+    "property_rsf": {"type": "number", "scope": "document", "hint": "Value after 'Property RSF:'."},
+    "budget_year": {"type": "year", "scope": "document", "hint": "Year of the new budget column (e.g. column '2031 Budget' -> 2031)."},
+    "gl_code": {"type": "string", "hint": "e.g. 4420-0000"},
+    "line_item": {"type": "string", "hint": "Account name exactly as printed."},
+    "section": {"type": "string", "hint": "Nearest section header above the line (the indented sub-header such as 'Storage Fee Revenue', 'Courtyard Upkeep', 'Kiosk Lease Revenue'), not top-level 'Income' or 'Expenses'."},
+    "prior_year_budget": {"type": "number", "hint": "Column '<prior year> Budget'."},
+    "prior_year_reforecast": {"type": "number", "hint": "Column '<prior year> Refore.'."},
+    "budget": {"type": "number", "hint": "Column '<new year> Budget' (the third amount column)."},
+    "reforecast_vs_prior_budget_variance": {"type": "number", "hint": "Column 'Refore. vs. Budget' amount (reforecast minus prior budget), sign as printed."},
+    "reforecast_vs_prior_budget_pct": {"type": "percent", "hint": "% Change next to it; null when N/A."},
+    "budget_vs_reforecast_variance": {"type": "number", "hint": "Column 'Budget vs. Refore.' amount (new budget minus reforecast), sign as printed."},
+    "budget_vs_reforecast_pct": {"type": "percent", "hint": "% Change next to it; null when N/A."},
+    "explanation_of_variance": {"type": "string", "hint": "All text in the Explanation of Variance column beside this line, starting on the line's own row (it may begin on the same line as the numbers) and continuing on the following lines until the next GL line or total; join wrapped lines with single spaces, verbatim. null if empty."}
+  },
+  "row_checks": [
+    "reforecast_vs_prior_budget_variance == prior_year_reforecast - prior_year_budget",
+    "budget_vs_reforecast_variance == budget - prior_year_reforecast"
+  ]
+}

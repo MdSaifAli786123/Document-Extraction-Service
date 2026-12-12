@@ -1,0 +1,16 @@
+{
+  "description_hint": "A row is every line that has its own GL code AND amounts, including TOTAL / NET lines that carry their own GL code. Header lines (GL code or label but no amounts) are not rows but are the section of the lines below them.",
+  "fields": {
+    "property_name": {"type": "string", "scope": "document", "hint": "Property name/identifier exactly as printed in the header, without the label (e.g. 'Property =  882 .882' -> '882 .882')."},
+    "period_start": {"type": "date", "scope": "document", "hint": "First day of the first month of the period (Period = Apr 2030-Mar 2031 -> 2030-04-01)."},
+    "period_end": {"type": "date", "scope": "document", "hint": "Last day of the last month of the period (Period = Apr 2030-Mar 2031 -> 2031-03-31)."},
+    "gl_code": {"type": "string"},
+    "line_item": {"type": "string", "hint": "Account name exactly as shown, leading spaces trimmed."},
+    "section": {"type": "string", "hint": "Text of the nearest header row above (a row without amounts), exactly as shown, e.g. 'Ancillary Revenue', 'CONTRACT SERVICES'. Total rows keep the section of the lines above them."},
+    "category": {"type": "string", "hint": "Revenue: income lines and totals of income (incl. total revenue / total income lines and net rental income). Expense: expense lines and totals of expenses (incl. total operating expenses, total expenses, non-operating expenses, interest, depreciation). Other: lines that net income against expenses (net operating income, net income, income before ...) and balance-sheet / capital lines (capital expenditure, building improvements, total assets)."},
+    "amount_total": {"type": "number", "hint": "Value in the 'Total' column for the full period (not budget or variance columns)."},
+    "amount_first_month": {"type": "number", "hint": "Value in the first monthly column."},
+    "amount_last_month": {"type": "number", "hint": "Value in the last monthly column."},
+    "months_with_activity": {"type": "integer", "computed": true, "hint": "Count of the monthly columns (not Total/Budget) with a non-zero value."}
+  }
+}

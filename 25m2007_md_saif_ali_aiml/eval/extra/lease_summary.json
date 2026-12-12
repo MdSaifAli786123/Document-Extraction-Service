@@ -1,0 +1,20 @@
+{
+  "name": "lease_summary",
+  "description": "Short summary of an office lease for a portfolio dashboard.",
+  "fields": {
+    "tenant": {"name": "Tenant", "description": "Who is leasing the space (legal entity as written)."},
+    "landlord": {"name": "Landlord", "description": "Owner entity leasing the space out."},
+    "suite": {"name": "Suite", "description": "Suite number of the leased space."},
+    "rsf": {"name": "RSF", "description": "Rentable square feet leased."},
+    "term_start": {"name": "Term Start", "description": "Date the lease term starts."},
+    "term_end": {"name": "Term End", "description": "Date the lease term ends."},
+    "term_length_months": {"name": "Term (months)", "description": "Length of the term in months."},
+    "starting_monthly_rent": {"name": "Starting Monthly Rent", "description": "Monthly base rent in the first rent period."},
+    "deposit": {"name": "Security Deposit", "description": "Cash security deposit amount."},
+    "can_renew": {"name": "Renewal Option?", "description": "Does the tenant have an option to renew? true or false."},
+    "can_terminate_early": {"name": "Early Termination?", "description": "Can the tenant terminate before the end of the term under a termination option? true or false."},
+    "expense_base_year": {"name": "Expense Base Year", "description": "Base year used for operating expense pass-throughs, if any."},
+    "abatement_months": {"name": "Free Rent", "description": "Months of free base rent, 0 if none."},
+    "brokers": {"name": "Brokers", "description": "Brokers named in the lease."}
+  }
+}

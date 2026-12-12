@@ -1,0 +1,25 @@
+{
+  "description_hint": "Rows come only from the unit-type availability table; ignore totals and any other tables.",
+  "fields": {
+    "property_name": {"type": "string", "scope": "document"},
+    "date": {"type": "date", "scope": "document", "hint": "Second (end) date of the reporting date range."},
+    "code": {"type": "string"},
+    "name": {"type": "string", "hint": "Exactly as in the Name column."},
+    "avg_sq_ft": {"type": "number"},
+    "avg_rent": {"type": "number"},
+    "units": {"type": "integer"},
+    "occ_no_notice": {"type": "integer"},
+    "vacant_rented": {"type": "integer"},
+    "vacant_unrented": {"type": "integer"},
+    "notice_rented": {"type": "integer"},
+    "notice_unrented": {"type": "integer"},
+    "avail": {"type": "integer"},
+    "model": {"type": "integer"},
+    "down": {"type": "integer"},
+    "admin": {"type": "integer"},
+    "percent_occupied": {"type": "percent"},
+    "p_occ_wornonrev": {"type": "percent"},
+    "percent_leased": {"type": "percent"},
+    "p_trend": {"type": "percent"}
+  }
+}

@@ -1,0 +1,347 @@
+{
+ "schema": "lease_abstraction",
+ "entries": [
+  {
+   "tenant_name": {
+    "value": "KESTREL ANALYTICS USA LLC",
+    "citation": "[Page 5] KESTREL ANALYTICS USA LLC, a Delaware limited liability company (\"Tenant\")",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "landlord_legal_name": {
+    "value": "850 N. HARLOW AVENUE LLC",
+    "citation": "[Page 5] 850 N. HARLOW AVENUE LLC, an Illinois limited liability company (\"Landlord\")",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "property_name": {
+    "value": "Harlow Office Building",
+    "citation": "[Page 1] Harlow Office Building",
+    "confidence": 0.97,
+    "page_numbers": [
+     1
+    ]
+   },
+   "building_address": {
+    "value": "ONE HARLOW PLACE, 850 N. HARLOW AVENUE, Naperville, Illinois 60540",
+    "citation": "[Page 5] commonly known as ONE HARLOW PLACE, 850 N. HARLOW AVENUE, Naperville, Illinois 60540",
+    "confidence": 0.88,
+    "page_numbers": [
+     5
+    ]
+   },
+   "premises": {
+    "value": "Suite 310",
+    "citation": "[Page 5] known as Suite 310 in the building",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "rentable_square_footage": {
+    "value": 1842,
+    "citation": "[Page 5] comprised of approximately 1,842 rentable square feet",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "pro_rata_share": {
+    "value": null,
+    "citation": "",
+    "confidence": 0.9
+   },
+   "permitted_use": {
+    "value": "general office purposes and no other purpose",
+    "citation": "[Page 5] Tenant shall use and occupy the Premises for general office purposes and no other purpose.",
+    "confidence": 0.88,
+    "page_numbers": [
+     5
+    ]
+   },
+   "lease_execution_date": {
+    "value": "2025-08-21",
+    "citation": "[Page 5] THIS LEASE is made as of the 21st day of August, 2025",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "lease_commencement_date": {
+    "value": "2025-10-01",
+    "citation": "[Page 5] commencing on the 1st day of October, 2025",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "rent_commencement_date": {
+    "value": "2026-01-01",
+    "citation": "[Page 5] beginning as of the commencement of the Term, monthly Base Rent shall abate in an amount equal to the first three (3) full calendar months of Base Rent.",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "lease_expiration_date": {
+    "value": "2027-04-30",
+    "citation": "[Page 5] terminating on the 30th day of April, 2027",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "lease_term_months": {
+    "value": 19,
+    "citation": "[Page 5] for the term of one (1) year and seven (7) months",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "rent_schedule_start_dates": {
+    "value": [
+     "2025-10-01"
+    ],
+    "citation": "[Page 5] October 1, 2025 through April 30, 2027",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "rent_schedule_end_dates": {
+    "value": [
+     "2027-04-30"
+    ],
+    "citation": "[Page 5] October 1, 2025 through April 30, 2027",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "rent_schedule_monthly_rent": {
+    "value": [
+     2845
+    ],
+    "citation": "[Page 5] $2,845.00",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "rent_schedule_annual_rent_per_rsf": {
+    "value": [
+     18.53
+    ],
+    "citation": "[Page 5] $2,845.00",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "total_base_rent": {
+    "value": 54055,
+    "citation": "[Page 5] October 1, 2025 through April 30, 2027 $2,845.00",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "base_rent_escalation": {
+    "value": "none",
+    "citation": "[Page 5] October 1, 2025 through April 30, 2027 $2,845.00",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "free_rent_months": {
+    "value": 3,
+    "citation": "[Page 5] the first three (3) full calendar months of Base Rent",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "security_deposit_amount": {
+    "value": 2850,
+    "citation": "[Page 31] the sum of Two Thousand Eight Hundred Fifty and 00/100 Dollars ($2,850.00)",
+    "confidence": 0.97,
+    "page_numbers": [
+     31
+    ]
+   },
+   "letter_of_credit_required": {
+    "value": false,
+    "citation": "[Page 31] Tenant has deposited with 850 N. HARLOW AVENUE LLC the sum of Two Thousand Eight Hundred Fifty and 00/100 Dollars ($2,850.00)",
+    "confidence": 0.97,
+    "page_numbers": [
+     31
+    ]
+   },
+   "expense_structure": {
+    "value": null,
+    "citation": "",
+    "confidence": 0.9
+   },
+   "base_year_expenses": {
+    "value": null,
+    "citation": "",
+    "confidence": 0.9
+   },
+   "base_year_taxes": {
+    "value": null,
+    "citation": "",
+    "confidence": 0.9
+   },
+   "electricity_provision": {
+    "value": "Tenant pays Commonwealth Edison directly via separate meter",
+    "citation": "[Page 7] shall be separately metered and billed directly to, and be the sole responsibility of, Tenant by Commonwealth Edison",
+    "confidence": 0.9,
+    "page_numbers": [
+     7
+    ]
+   },
+   "parking_spaces": {
+    "value": null,
+    "citation": "",
+    "confidence": 0.9
+   },
+   "parking_monthly_charge": {
+    "value": null,
+    "citation": "",
+    "confidence": 0.9
+   },
+   "ti_allowance_total": {
+    "value": null,
+    "citation": "",
+    "confidence": 0.9
+   },
+   "renewal_option_exists": {
+    "value": false,
+    "citation": "[Page 5] for the term of one (1) year and seven (7) months, commencing on the 1st day of October, 2025 and terminating on the 30th day of April, 2027",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "renewal_options_count": {
+    "value": 0,
+    "citation": "[Page 5] for the term of one (1) year and seven (7) months, commencing on the 1st day of October, 2025 and terminating on the 30th day of April, 2027",
+    "confidence": 0.97,
+    "page_numbers": [
+     5
+    ]
+   },
+   "renewal_term_months": {
+    "value": [],
+    "citation": "",
+    "confidence": 0.9
+   },
+   "renewal_notice_months": {
+    "value": [],
+    "citation": "",
+    "confidence": 0.9
+   },
+   "early_termination_right": {
+    "value": false,
+    "citation": "[Page 17] If such estimate is that the amount of time required to substantially complete such repair and restoration will exceed two hundred seventy (270) days",
+    "confidence": 0.97,
+    "page_numbers": [
+     17
+    ]
+   },
+   "termination_fee_description": {
+    "value": null,
+    "citation": "",
+    "confidence": 0.9
+   },
+   "right_to_sublet": {
+    "value": "With prior written consent of Landlord, not unreasonably withheld",
+    "citation": "[Page 20] Landlord agrees not to unreasonably withhold its consent to any proposed assignment or subletting",
+    "confidence": 0.88,
+    "page_numbers": [
+     20
+    ]
+   },
+   "guarantor_name": {
+    "value": null,
+    "citation": "",
+    "confidence": 0.9
+   },
+   "broker_names": {
+    "value": [
+     "PINNACLE REALTY"
+    ],
+    "citation": "[Page 33] The Tenant represents that the Tenant has dealt with (and only with) PINNACLE REALTY, as broker",
+    "confidence": 0.97,
+    "page_numbers": [
+     33
+    ]
+   },
+   "late_fee": {
+    "value": "One Hundred Fifty and 00/100 Dollars ($150.00) late charge and shall bear interest until paid at the annual rate of four (4%) percent in excess of the Corporate base rate then announced from time to time by FIRST MERIDIAN",
+    "citation": "[Page 27] One Hundred Fifty and 00/100 Dollars ($150.00) late charge and shall bear interest until paid at the annual rate of four (4%) percent in excess of the Corporate base rate then announced from time to time by FIRST MERIDIAN",
+    "confidence": 0.7,
+    "page_numbers": [
+     27
+    ]
+   },
+   "holdover_rent": {
+    "value": "double the Base Rent set forth in Paragraph 1 hereof and any appropriate Additional Rent then applicable",
+    "citation": "[Page 21] Tenant shall pay to Landlord double the Base Rent set forth in Paragraph 1 hereof and any appropriate Additional Rent then applicable (the “Holdover Rate”)",
+    "confidence": 0.8,
+    "page_numbers": [
+     21
+    ]
+   }
+  }
+ ],
+ "metadata": {
+  "model_calls": 7,
+  "tokens_in": 102349,
+  "tokens_out": 10579,
+  "cost_usd": 0.034422,
+  "models": {
+   "anthropic/claude-haiku-5.5": {
+    "calls": 4,
+    "tokens_in": 62071,
+    "tokens_out": 6821,
+    "cost_usd": 0.009618
+   },
+   "anthropic/claude-sonnet-5.5": {
+    "calls": 1,
+    "tokens_in": 5093,
+    "tokens_out": 878,
+    "cost_usd": 0.018966
+   },
+   "openai/gpt-6-luna": {
+    "calls": 2,
+    "tokens_in": 35185,
+    "tokens_out": 2880,
+    "cost_usd": 0.005838
+   }
+  },
+  "latency_ms": 44684,
+  "pipeline": {
+   "route": "single",
+   "document_kind": "docx",
+   "pages": 42,
+   "ocr_pages": 2,
+   "llm_cache_hits": 0,
+   "llm_failures": 0,
+   "cost_usd_if_uncached": 0.034422,
+   "field_tiers": {
+    "strategy": "gated",
+    "fields": 40,
+    "cheap_agree": 38,
+    "strong": 2
+   },
+   "warnings": []
+  }
+ }
+}

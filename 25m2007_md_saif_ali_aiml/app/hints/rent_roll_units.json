@@ -1,0 +1,23 @@
+{
+  "description_hint": "Each unit is a block: the unit line (it may itself carry the first charge line) followed by its other charge lines and a 'Charge Total' line. Stop before property totals and summary sections.",
+  "fields": {
+    "property_name": {"type": "string", "scope": "document"},
+    "report_period": {"type": "month", "scope": "document", "hint": "Month the rent roll is for, YYYY-MM (e.g. 'Feb 2023' -> 2023-02)."},
+    "unit_number": {"type": "string"},
+    "unit_type_code": {"type": "string"},
+    "unit_square_feet": {"type": "number"},
+    "unit_status": {"type": "string", "hint": "Exactly as shown."},
+    "resident_name": {"type": "string", "hint": "null for vacant units (placeholders like '-- Vacant --' are not names)."},
+    "market_rent": {"type": "number"},
+    "monthly_rent": {"type": "number", "hint": "Sum of the block's charge lines whose charge code is exactly 'Rent'; 0 if none."},
+    "monthly_other_charges": {"type": "number", "hint": "Sum of the block's other charge lines (every charge code except 'Rent'); 0 if none."},
+    "monthly_total_charges": {"type": "number", "hint": "Value on the block's 'Charge Total' line."},
+    "deposit_held": {"type": "number", "hint": "0 if blank."},
+    "balance": {"type": "number", "hint": "null if blank."},
+    "move_in_date": {"type": "date"},
+    "lease_start_date": {"type": "date"},
+    "lease_end_date": {"type": "date"},
+    "expected_move_out_date": {"type": "date"}
+  },
+  "row_checks": ["monthly_rent + monthly_other_charges == monthly_total_charges"]
+}

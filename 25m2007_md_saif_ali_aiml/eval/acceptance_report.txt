@@ -1,0 +1,44 @@
+﻿# Acceptance run, 2026-11-26 (scripts/acceptance.py)
+# Service started from the submission zip on an empty Docker, LLM_CACHE=0, LLM_BASE_URL -> scripts/harness_gateway.py
+# (forwards to OpenRouter, logs every call, injects ~15% 429/503 faults). 16-job load at 10 in flight.
+
+[PASS] T1 POST /jobs -> 202 JobStatus: status 202, keys ['created_at', 'error', 'job_id', 'result', 'stage', 'status'], 102 ms
+[PASS] T1 missing file -> 400: got 400 {"code":"MISSING_FILE","message":"multipart field `file` is required"}
+[PASS] T1 missing schema -> 400: got 400 {"code":"MISSING_SCHEMA","message":"multipart field `schema` is required"}
+[PASS] T1 schema not JSON -> 400: got 400 {"code":"BAD_SCHEMA","message":"Expecting property name enclosed in double quotes: line 1 
+[PASS] T1 unsupported type -> 400: got 400 {"code":"UNSUPPORTED_FILE_TYPE","message":"unsupported file type .png for 'a.png'. Support
+[PASS] T1 file > 50 MB -> 413: got 413 {"code":"FILE_TOO_LARGE","message":"file exceeds 50 MB"}
+[PASS] T1 unknown job id -> 404: got 404 {"code":"NOT_FOUND","message":"unknown job id"}
+[PASS] T1 GET /health: {"status":"ok","version":"1.0.0"}
+[PASS] T2 boxscore_001.csv: SUCCESS in 14s, score 1.000, halluc 0, rows 10/10, cited 200/200, located 200, $0.0016
+[PASS] T2 budget_001.pdf: SUCCESS in 20s, score 0.992, halluc 0, rows 55/55, cited 741/741, located 741, $0.0118
+[PASS] T2 lease_001.pdf: SUCCESS in 52s, score 0.925, halluc 0, rows 1/1, cited 34/34, located 34, $0.0589
+[PASS] T2 lease_002.docx: SUCCESS in 32s, score 0.950, halluc 0, rows 1/1, cited 29/29, located 29, $0.0306
+[PASS] T2 lease_003.pdf: SUCCESS in 66s, score 0.850, halluc 0, rows 1/1, cited 37/37, located 37, $0.0642
+[PASS] T2 om_001.pdf: SUCCESS in 44s, score 1.000, halluc 0, rows 1/1, cited 24/24, located 24, $0.0105
+[PASS] T2 rentroll_001.xlsx: SUCCESS in 30s, score 1.000, halluc 0, rows 325/325, cited 5108/5108, located 5082, $0.0039
+[PASS] T2 t12_001.xlsx: SUCCESS in 26s, score 1.000, halluc 0, rows 119/119, cited 1309/1309, located 1071, $0.0046
+[PASS] T2 sample mean (tools/validate.py): 0.965 over 8 documents
+[PASS] T2 POST /jobs latency: max 123 ms over 8 uploads (limit 2 s)
+[PASS] T3 unseen x_lease_summary_001: score 0.929, halluc 0, misses ['suite']
+[PASS] T3 unseen x_lease_summary_002: score 0.929, halluc 0, misses ['suite']
+[PASS] T3 unseen x_lease_summary_003: score 1.000, halluc 0, misses []
+[PASS] T3 unseen x_property_snapshot: score 1.000, halluc 0, misses []
+[PASS] T3 unseen x_loan_terms_absent: score 1.000, halluc 0, misses []
+[PASS] T4 null discipline (5 fields absent from a rent roll): 1 entries, non-null values [], null-with-citation [], boolean 'false otherwise' -> false
+[PASS] T3 unseen field lists mean: 0.971 over 5 lists
+[PASS] T5 idempotency (same file + field list): c5c02a9614c34c9fb0e6f0c5b6c897a4 vs c5c02a9614c34c9fb0e6f0c5b6c897a4
+[PASS] T5 tenant isolation: other org 404, no org 404, own org 200
+[PASS] T6 webhook delivers the final job object: delivered=True, status SUCCESS, entries 10
+[PASS] T7 encrypted.pdf: FAILED DOCUMENT_UNREADABLE: PDF is password protected | job id in worker logs: True
+[PASS] T7 corrupt.pdf: FAILED DOCUMENT_UNREADABLE: cannot open PDF: Failed to open file '/data/uploads/a5f126f7 | job id in worker logs: True
+[PASS] T7 empty_sheet.xlsx: FAILED DOCUMENT_UNREADABLE: XLSX has no data | job id in worker logs: True
+[PASS] T8 load: 16 jobs, 10 in flight: completed 16/16, statuses {'SUCCESS': 16}, unique ids 16, p50 27s, p95 56s, max 70s, wall 78s, POST max 130 ms
+[PASS] T9 worker killed mid-job: killed accept-worker-1; final SUCCESS 94s after the kill; terminal writes 1
+[PASS] T10 scale to 4 workers: 4 worker containers, jobs ['SUCCESS', 'SUCCESS', 'SUCCESS', 'SUCCESS']
+[PASS] T11 terminal statuses never change: 40 finished jobs re-read, 0 changed
+[PASS] T12 all model traffic via LLM_BASE_URL: 400 requests, unexpected paths 0
+[PASS] T12 only allowed models: models used: ['anthropic/claude-haiku-5.5', 'anthropic/claude-sonnet-5.5', 'openai/gpt-6-luna']
+[PASS] T12 throttling / 5xx do not fail jobs: 52 injected faults (26 x 429, 26 x 503), 0 real upstream errors; jobs above still succeeded
+[PASS] T12 cost per sample document, measured at the gateway: $0.0234 per document (gateway) vs $0.0233 (service metadata); whole test $0.779
+==== 39/39 checks passed in 354s ====
